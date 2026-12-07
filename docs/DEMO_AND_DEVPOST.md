@@ -10,7 +10,7 @@ A constrained English/Nepali copilot answers questions and creates a one-page si
 
 For the August 2026 Syapru Besi case, the prototype flags 1.8 km² of candidate change, 164 potentially affected mapped buildings, 5.82 km of mapped road and three possibly cut-off settlements. These are **unverified screening estimates**, not confirmed damage. Preliminary spatial overlap with EMSR927 mass-movement polygons is reported in the technical report; EMSR927 was used only for evaluation. ValleyLink is an educational prototype and is not an emergency response tool.
 
-**Source and setup:** https://github.com/mdminhaj-2106/valleylink-hackathon-2026
+**Source and setup:** https://github.com/maxxhaj/valleylink-hackathon-2026
 
 ## Video shot list and narration (~3 minutes)
 

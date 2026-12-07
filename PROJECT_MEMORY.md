@@ -5,7 +5,7 @@ Last reviewed: 2026-10-11 (Asia/Kolkata). This is the current handoff; update it
 ## Project and goal
 
 - Track B, Multimodal AI Hackathon 2026: map flood/debris change, potentially affected infrastructure, and possibly cut-off settlements from an area and event date.
-- Repository: `https://github.com/mdminhaj-2106/valleylink-hackathon-2026`; local checkout: this directory.
+- Repository: `https://github.com/maxxhaj/valleylink-hackathon-2026`; local checkout: this directory.
 - Deadline supplied by the user: 15 October 2026. Team: two humans plus Codex. Human names and Devpost accounts have not been provided here.
 - Source briefs: `/Users/sufi_spryzen/Downloads/Track B.pdf` and `/Users/sufi_spryzen/Downloads/Multimodal AI Hackathon 2026 - Submission Guidelines.pdf`.
 

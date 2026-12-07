@@ -60,7 +60,7 @@ An additional AOI01 feature check uses the EMSR927 v1 grading archive after infe
 
 ## 6. Reproduction, references and attribution
 
-The public [repository](https://github.com/mdminhaj-2106/valleylink-hackathon-2026) contains setup instructions, dependencies, the dashboard, tests and the source-attributed reference case. Create a Python 3.11+ environment, install `requirements.txt`, then run `streamlit run app.py`. The bundled case needs no keys; new live analyses require Copernicus OAuth and an ohsome API key in a local `.env` file. No training dataset was used; the rules are fixed, so no training-dataset citation is claimed.
+The public [repository](https://github.com/maxxhaj/valleylink-hackathon-2026) contains setup instructions, dependencies, the dashboard, tests and the source-attributed reference case. Create a Python 3.11+ environment, install `requirements.txt`, then run `streamlit run app.py`. The bundled case needs no keys; new live analyses require Copernicus OAuth and an ohsome API key in a local `.env` file. No training dataset was used; the rules are fixed, so no training-dataset citation is claimed.
 
 Data and methods: [Copernicus Data Space Sentinel APIs](https://documentation.dataspace.copernicus.eu/APIs.html); [ohsome API](https://docs.ohsome.org/ohsome-api/v2/); [OpenStreetMap](https://www.openstreetmap.org/copyright); [EMSR927](https://mapping.emergency.copernicus.eu/activations/EMSR927/) (evaluation only).
 
